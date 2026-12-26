@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BharatMade</title>
+  <style>
+    :root {
+      --bg: #F6F5F2;
+      --surface: #FFFFFF;
+      --ink: #1C2331;
+      --ink-2: #4B5565;
+      --primary: #1A2B4C;
+      --accent: #E05A2B;
+      --line: #E4E2DC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(26, 43, 76, 0.05);
+    }
+    .flag-bar { display: flex; height: 5px; }
+    .flag-bar span { flex: 1; }
+    .saffron { background: #FF9933; }
+    .white { background: #FFFFFF; }
+    .green { background: #138808; }
+    .content { padding: 32px 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; color: var(--primary); }
+    .meta { color: var(--ink-2); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; color: var(--primary); margin: 28px 0 8px; }
+    p, li { font-size: 15px; color: var(--ink-2); }
+    ul { padding-left: 20px; }
+    .callout {
+      background: #FFF7F3;
+      border: 1px solid #F7D4C7;
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      color: #6B2A14;
+      font-size: 14px;
+    }
+    code {
+      background: #F1EFE9;
+      padding: 2px 5px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 16px 28px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="flag-bar">
+      <span class="saffron"></span>
+      <span class="white"></span>
+      <span class="green"></span>
+    </div>
+    <div class="content">
+      <h1>Privacy Policy for BharatMade</h1>
+      <p class="meta">
+        Package: <code>com.bharatmade.directory</code> &middot; Effective Date: December 25, 2026 &middot; Last Updated: December 25, 2026
+      </p>
+
+      <div class="callout">
+        <strong>Summary:</strong> BharatMade does <strong>not</strong> require user accounts, does <strong>not</strong> collect personal information on our servers, and stores your saved items and preferences strictly on your device.
+      </div>
+
+      <h2>1. Who We Are</h2>
+      <p>
+        BharatMade (&ldquo;the App&rdquo;) is a Made in India product discovery directory that helps users explore Indian brands, compare similar products across brands, and open official marketplace or brand product pages to buy items directly.
+      </p>
+
+      <h2>2. Information We Collect</h2>
+      <p>
+        We do <strong>not</strong> collect, sell, rent, or transmit personally identifiable information (such as your name, email address, phone number, precise location, contacts, photos, or payment details) to our servers.
+      </p>
+      <ul>
+        <li><strong>On-device storage only:</strong> Bookmarked/saved products, recently viewed items, layout preferences, cached live catalog JSON, and local outbound link click counts are stored locally on your device using Android <code>SharedPreferences</code> and WebView <code>localStorage</code>.</li>
+        <li><strong>Clearing your data:</strong> You can delete all saved items, cached live data, or local click counters at any time from within the App or by clearing App storage in Android Settings.</li>
+      </ul>
+
+      <h2>3. Permissions &amp; Network Requests</h2>
+      <ul>
+        <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used solely over HTTPS to fetch optional remote product catalog updates (<code>catalog.json</code>) and display product images from authorized partner feeds.</li>
+        <li><strong>Package Visibility (<code>&lt;queries&gt;</code>):</strong> Used strictly so tapping a &ldquo;Buy&rdquo; button can open supported shopping apps (such as Amazon India, Flipkart, Myntra, Nykaa, Tata Neu, JioMart, or BigBasket) or fall back to your default web browser. We do not inventory or transmit your installed app list.</li>
+      </ul>
+
+      <h2>4. Third-Party Stores &amp; Affiliate Links</h2>
+      <p>
+        BharatMade links directly to external retailers and brand websites (including Amazon India, Flipkart, Myntra, Nykaa, BigBasket, JioMart, and official brand stores). When you tap a buy link, you leave BharatMade and interact directly with that third party, which operates under its own privacy policy and terms of service.
+      </p>
+      <p>
+        <strong>Affiliate Disclosure:</strong> Some outbound links in BharatMade are affiliate links. As an affiliate partner (such as Amazon Associates or partner networks), BharatMade may earn a small commission from qualifying purchases at no extra cost to you.
+      </p>
+
+      <h2>5. Children&rsquo;s Privacy</h2>
+      <p>
+        BharatMade is intended for general audiences aged 13 and older who browse consumer products online. We do not knowingly collect personal data from children under 13.
+      </p>
+
+      <h2>6. Security</h2>
+      <p>
+        Cleartext HTTP traffic is disabled inside the Android app (<code>usesCleartextTraffic=&quot;false&quot;</code>). Remote catalog feeds and product images are loaded over HTTPS only.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as the App evolves. Any updates will be published at this URL with a revised &ldquo;Last Updated&rdquo; date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or want to report a product listing issue, please contact:<br />
+        <strong>Email:</strong> <a href="mailto:contactdaiwikam@gmail.com">contactdaiwikam@gmail.com</a><br />
+        <em>(Replace this placeholder email with your real support email before hosting and submitting to Google Play.)</em>
+      </p>
+    </div>
+    <footer>
+      &copy; 2026 BharatMade. Prices, discounts, and availability are indicative; final checkout happens on the respective third-party store.
+    </footer>
+  </main>
+</body>
+</html>
